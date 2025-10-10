@@ -1,8 +1,37 @@
-# 🧭 Youbbly Wiki
+# 🌀 Youbbly Wiki
 
-- [🏠 Home](Home)
-- [⚙️ Setup](Setup)
-- [🎛️ Mixer](Mixer)
-- [🌍 YouTube Dub Extractor](Extractor)
-- [🧠 Learning Concept](Learning-Theory)
-- [🧩 Roadmap](Roadmap)
+> 🎧 Learn languages through sound, rhythm, and immersion.
+
+---
+
+## 🚀 Getting Started
+- [Setup](Setup)
+- [Extractor](Extractor)
+- [Mixer](Mixer)
+
+---
+
+## 🧠 Understanding Youbbly
+- [Learning Theory](Learning-Theory)
+- [Advanced Usage](Advanced-Usage)
+- [Contributing](Contributing)
+
+---
+
+## 🧩 Quick Links
+- [GitHub Repository](https://github.com/KuuuGR/Youbbly)
+- [Discussions](https://github.com/KuuuGR/Youbbly/discussions)
+- [Issues](https://github.com/KuuuGR/Youbbly/issues)
+
+---
+
+## 🌍 Supported Languages
+🇬🇧 English • 🇵🇱 Polish • 🇯🇵 Japanese • 🇪🇸 Spanish • 🇰🇷 Korean  
+(More coming soon...)
+
+---
+
+## 🧠 Core Idea
+
+> “We don’t translate — we **oscillate** between languages.”  
+> — *The Youbbly Principle*
