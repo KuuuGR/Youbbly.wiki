@@ -26,3 +26,12 @@ python3 yt_dub_extractor_auto_mix.py \
   --native pl \
   --auto-mix \
   --mode dual-combo --fade-shape equal-power --t-slow 60
+
+🎵 Output:
+dub_pl.mp3
+dub_en.mp3
+dub_ja.mp3
+dub_es.mp3
+mix_pl_en.mp3
+mix_pl_ja.mp3
+mix_pl_es.mp3
