@@ -29,7 +29,6 @@ useful for language learning with Youbbly 🎧
 | ✅ **[Dr. Sten Ekberg](https://www.youtube.com/@drekberg)** | Health, longevity, natural medicine | Many videos now include **multi-language dubbed tracks** (PL, ES, JA, etc.). Content covers nutrition, exercise, metabolism, and stress. |
 | ✅ **[Stand to Reason](https://www.youtube.com/@STRvideos)** | Faith, philosophy, ethics | Channel discussing Christian worldview and clear reasoning about faith. Verified **multi-language dubs** (PL, ES, JP, etc.) available on many videos such as [this one](https://www.youtube.com/watch?v=zA-UHB2WcT4). |
 
-
 ---
 
 ## 🎓 Educational / Informative
@@ -80,4 +79,4 @@ Please include:
 
 ---
 
-_Last updated: October 10, 2025
+_Last updated: October 10, 2025_
