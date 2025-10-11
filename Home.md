@@ -39,9 +39,9 @@ mix_pl_ja.mp3
 mix_pl_es.mp3
 ```
 
-📚 Learn More
+## 📚 Learn More
 
-[[Setup]](Setup)
+- [[Setup]](Setup)
 [[Extractor]](Extractor)
 [[Mixer Details]](Mixer)
 [[Extractor Guide]](Extractor)
