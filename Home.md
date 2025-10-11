@@ -45,12 +45,10 @@ mix_pl_es.mp3
 [[Extractor]](Extractor)
 [[Mixer Details]](Mixer)
 [[Extractor Guide]](Extractor)
-[[Learning Concept]](Learning-Theory)
+[[Learning Theory]](Learning-Theory)
+[[Advanced Usage]](Advanced-Usage)
+[[Contributing]](Contributing)
 
-- [Learning Theory](Learning-Theory)
-- [Advanced Usage](Advanced-Usage)
-- [Contributing](Contributing)
-
-- [GitHub Repository](https://github.com/KuuuGR/Youbbly)
-- [Discussions](https://github.com/KuuuGR/Youbbly/discussions)
-- [Issues](https://github.com/KuuuGR/Youbbly/issues)
+- [[GitHub Repository]](https://github.com/KuuuGR/Youbbly)
+- [[Discussions]](https://github.com/KuuuGR/Youbbly/discussions)
+- [[Issues]](https://github.com/KuuuGR/Youbbly/issues)
