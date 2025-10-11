@@ -27,6 +27,8 @@ useful for language learning with Youbbly 🎧
 | ✅ **[The Diary Of A CEO](https://www.youtube.com/@TheDiaryOfACEO)** | Interviews, self-improvement | Steven Bartlett’s popular interview podcast. Some episodes include **auto-generated multilingual dubs** (PL, ES, JP, etc.). Excellent for testing natural speech dubbing. |
 | ✅ **[Dark LORE Dash](https://www.youtube.com/@DarkLOREDash)** | RPG lore narration | Narrations of RPG storylines with optional dubbed audio. Great for practicing English vs. dubbed comparisons in story-based content. |
 | ✅ **[Dr. Sten Ekberg](https://www.youtube.com/@drekberg)** | Health, longevity, natural medicine | Many videos now include **multi-language dubbed tracks** (PL, ES, JA, etc.). Content covers nutrition, exercise, metabolism, and stress. |
+| ✅ **[Stand to Reason](https://www.youtube.com/@STRvideos)** | Faith, philosophy, ethics | Channel discussing Christian worldview and clear reasoning about faith. Verified **multi-language dubs** (PL, ES, JP, etc.) available on many videos such as [this one](https://www.youtube.com/watch?v=zA-UHB2WcT4). |
+
 
 ---
 
