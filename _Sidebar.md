@@ -31,6 +31,12 @@
 
 ---
 
+## 🌐 Resources
+- [Dubbed Channels](Dubbed-Channels)
+
+---
+
+
 ## 🧠 Core Idea
 
 > “We don’t translate — we **oscillate** between languages.”  
