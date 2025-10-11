@@ -43,10 +43,9 @@ mix_pl_es.mp3
 
 [[Setup]](Setup)
 [[Extractor]](Extractor)
-[[Mixer Details]](Mixer Details)
-[[Extractor Guide]](Extractor Guide)
-[[Learning Concept]](Learning Concept)
-[[Mixer]](Mixer)
+[[Mixer Details]](Mixer)
+[[Extractor Guide]](Extractor)
+[[Learning Concept]](Learning)
 
 - [Learning Theory](Learning-Theory)
 - [Advanced Usage](Advanced-Usage)
