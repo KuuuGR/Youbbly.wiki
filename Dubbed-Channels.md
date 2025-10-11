@@ -78,4 +78,4 @@ Please include:
 
 ---
 
-_Last updated: {{DATE}}_
+_Last updated: October 10, 2025
