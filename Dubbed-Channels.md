@@ -1,48 +1,81 @@
 # 🌐 Dubbed YouTube Channels
 
-YouTube now supports **multi-language audio tracks (dubbing)** for selected creators.  
-Below is a curated list of channels known to publish videos with multiple dubs  
-(English, Polish, Japanese, Spanish, Korean, etc.).
+YouTube began rolling out **multi-language dubbed audio** in 2024–2025.  
+However, **very few channels currently use it**, even among large educational creators.  
+This list tracks **verified or promising channels** for real bilingual/multilingual playback —  
+useful for language learning with Youbbly 🎧
 
-> 💡 Tip: Run  
-> `yt-dlp -F <video_url>`  
-> to see all available languages for any given video.
+> 💡 Run `yt-dlp -F <video_url>` to see if a video includes `[pl]`, `[es-US]`, `[ja]`, `[ko]`, etc.  
+> Channels listed with ~~strikethrough~~ have **no true dubbed tracks yet** (subtitles only).
+
+---
+
+### 🔖 Legend
+| Symbol | Meaning |
+|:------:|----------|
+| ✅ | Confirmed dubbed (multiple audio tracks) |
+| ⚠️ | Partial / experimental dubbing |
+| ❌ | Subtitles only |
+| ~~text~~ | No verified dubs yet |
+
+---
+
+## 🧠 Real Dubbed Channels (Verified)
+
+| Channel | Focus | Notes |
+|----------|--------|-------|
+| ✅ **[The Diary Of A CEO](https://www.youtube.com/@TheDiaryOfACEO)** | Interviews, self-improvement | Steven Bartlett’s popular interview podcast. Some episodes include **auto-generated multilingual dubs** (PL, ES, JP, etc.). Excellent for testing natural speech dubbing. |
+| ✅ **[Dark LORE Dash](https://www.youtube.com/@DarkLOREDash)** | RPG lore narration | Narrations of RPG storylines with optional dubbed audio. Great for practicing English vs. dubbed comparisons in story-based content. |
+| ✅ **[Dr. Sten Ekberg](https://www.youtube.com/@drekberg)** | Health, longevity, natural medicine | Many videos now include **multi-language dubbed tracks** (PL, ES, JA, etc.). Content covers nutrition, exercise, metabolism, and stress. |
 
 ---
 
 ## 🎓 Educational / Informative
+
 | Channel | Languages | Notes |
 |----------|------------|-------|
-| **Kurzgesagt – In a Nutshell** | EN, DE, ES, JP, KR | High-quality narration and dubbing |
-| **DW Documentary** | EN, DE, ES, FR, PL | Many videos offer dubbed versions |
-| **Bloomberg Originals** | EN, ES, JP | Often provides localized tracks |
-| **Al Jazeera English** | EN, AR, ES | Some reports dubbed or subtitled |
-| **The Economist** | EN, ES, JP | Occasional dubs in new content |
+| ~~Kurzgesagt – In a Nutshell~~ | EN, DE, ES, JP | ❌ Subtitled only — no real multi-audio dubs |
+| ~~DW Documentary~~ | EN, DE, ES, FR, PL | ❌ Subtitled uploads only (no alternate audio streams) |
+| ~~Bloomberg Originals~~ | EN, ES, JP | ❌ Subtitles only |
+| ~~Al Jazeera English~~ | EN, AR, ES | ❌ Subtitles only |
+| ~~The Economist~~ | EN, ES, JP | ❌ Subtitles only |
 
 ---
 
-## 🧠 Science & Learning
+## 🧬 Science & Learning
+
 | Channel | Languages | Notes |
 |----------|------------|-------|
-| **NASA** | EN, ES | Educational and mission explainers |
-| **BBC Earth** | EN, ES, PL | Dubbed nature content available |
-| **TED-Ed Japan / Korea** | EN, JP, KR | Some videos have native audio versions |
-| **National Geographic** | EN, ES, PL | Popular for bilingual listening practice |
+| ~~NASA~~ | EN, ES | ❌ Subtitles only |
+| ~~BBC Earth~~ | EN, ES, PL | ❌ Subtitles only |
+| ~~TED-Ed Japan / Korea~~ | EN, JP, KR | ❌ Subtitles only |
+| ~~National Geographic~~ | EN, ES, PL | ❌ Subtitles only |
 
 ---
 
 ## 🎬 Entertainment / Culture
+
 | Channel | Languages | Notes |
 |----------|------------|-------|
-| **Netflix Trailers** | EN, ES, PL, JP, KR | Dubs match official series releases |
-| **Disney+** | EN, ES, JP, PL | Many trailers use official dubbing |
-| **Crunchyroll** | JP, EN | Anime with full bilingual dubs |
-| **Warner Bros.** | EN, ES, PL | Movie trailers often carry dubs |
+| ~~Netflix Trailers~~ | EN, ES, PL, JP, KR | ❌ Subtitles only |
+| ~~Disney+~~ | EN, ES, JP, PL | ❌ Subtitles only |
+| ~~Crunchyroll~~ | JP, EN | ❌ Separate channels for dubs, not multi-audio |
+| ~~Warner Bros.~~ | EN, ES, PL | ❌ Subtitles only |
 
 ---
 
-## 🧩 How to Find Dubs
-1. Check under the video → ⚙️ *Settings → Audio track*  
-2. Or list tracks via command line:  
-   ```bash
-   yt-dlp -F "https://www.youtube.com/watch?v=<VIDEO_ID>"
+## 🧠 Contribute New Finds
+
+Have you found a video or channel with true **multi-audio dubbing**?
+
+👉 [Share it in our Wiki Suggestions Discussion →](https://github.com/KuuuGR/Youbbly/discussions/categories/wiki-suggestions)
+
+Please include:
+- Channel link  
+- Example video link  
+- Confirmed dubbed languages (`yt-dlp -F <url>`)  
+- Brief description (topic, style, usefulness for learners)
+
+---
+
+_Last updated: {{DATE}}_
