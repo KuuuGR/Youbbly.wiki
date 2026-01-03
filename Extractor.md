@@ -86,7 +86,7 @@ yt-dlp -f "bestaudio[language=es]" -x --audio-format mp3 -o "dub_es.%(ext)s" "<u
 
 ## 💡 Tips
 
-* Use `yt-dlp -F <url>` to list all available languages and formats.
+* Use `yt-dlp -F "url"` to list all available languages and formats.
 * The `[language=xx]` filter works best for videos with **YouTube’s “multi-audio” dubbing**.
 * If the video does **not** have multilingual tracks, Youbbly will simply extract one version.
 * Combine this extractor with the **Youbbly Mixer** for automatic stereo creation.
