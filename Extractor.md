@@ -1,56 +1,42 @@
- # 🌍 YouTube Dub Extractor — `yt_dub_extractor_auto_mix.py`
-
+# 🌍 YouTube Dub Extractor — `yt_dub_extractor_auto_mix.py`
 
 The **YouTube Dub Extractor** is Youbbly’s smart downloader.  
-
 It automatically detects and downloads *localized dubbed audio tracks* from YouTube videos  
-
 — so you can later mix them with the [🎛️ Mixer](Mixer) for bilingual listening.
 
-
 ---
-
 
 ## 🎬 What It Does
 
-
 ✅ Uses **`yt-dlp`** to find all available dubbed audio tracks  
-
+✅ **Bypasses Bot Detection:** Supports browser cookies to avoid "Sign in to confirm you are not a bot" errors.  
 ✅ Downloads each language version as a separate file (`dub_pl.mp3`, `dub_en.mp3`, etc.)  
-
 ✅ Optionally **auto-mixes** them into bilingual stereo versions in one go  
-
 
 ---
 
-
 ## 🔧 Basic Usage
 
-check available translations
+### 1. Check available translations
+Use `yt-dlp` with cookies to see what languages are hidden behind the login wall:
 
 ```bash
-Use `yt-dlp -F "url"` to list all available languages and formats.
-
-````
+yt-dlp --cookies-from-browser firefox -F "url"
 
 use command
+```
+2. Run the Extractor
 
 ```bash
 
 python3 yt_dub_extractor_auto_mix.py \
-
-  --url "https://www.youtube.com/watch?v=hAMa1nWM49A" \
-
-  --langs en ja es \
-
-  --native pl \
-
+  --url "[https://www.youtube.com/watch?v=xldMXTPGMGI](https://www.youtube.com/watch?v=xldMXTPGMGI)" \
+  --langs ru uk es pl \
+  --native es \
+  --cookies-from-browser firefox \
   --auto-mix \
-
   --mode dual-combo \
-
   --fade-shape equal-power \
-
   --t-slow 60
 
 ````
@@ -95,32 +81,21 @@ mix_pl_es.mp3
 
 ## ⚙️ Options
 
+<html><head></head><body>
+Flag | Description
+-- | --
+--url | YouTube video URL
+--langs | Target dubbed language codes (e.g., en ja es)
+--native | Native language to pair each with
+--cookies-from-browser | NEW: Extract cookies from browser (firefox, chrome) to bypass bot detection.
+--auto-mix | Automatically mixes each dub with the native one
+--mode | Mixer mode (split-ear, dual-combo, mono-combo)
+--fade-shape | Fade type (equal-power, linear)
+--t-slow | Full fade cycle time (seconds)
+--contrast | Emphasis strength between language shifts
+--bitrate | Output bitrate for MP3 (default: 192k)
 
-| Flag           | Description                                          |
-
-| -------------- | ---------------------------------------------------- |
-
-| `--url`        | YouTube video URL                                    |
-
-| `--langs`      | Target dubbed language codes (e.g., `en ja es`)      |
-
-| `--native`     | Native language to pair each with                    |
-
-| `--auto-mix`   | Automatically mixes each dub with the native one     |
-
-| `--mode`       | Mixer mode (`split-ear`, `dual-combo`, `mono-combo`) |
-
-| `--fade-shape` | Fade type (`equal-power`, `linear`)                  |
-
-| `--t-slow`     | Full fade cycle time (seconds)                       |
-
-| `--contrast`   | Emphasis strength between language shifts            |
-
-| `--bitrate`    | Output bitrate for MP3 (default: 192k)               |
-
-
----
-
+</body></html>
 
 ## 🎯 Direct Downloads by Language (Manual Method)
 
